@@ -1,4 +1,3 @@
-
 import inspect
 import sys
 import re
@@ -7,32 +6,25 @@ import discord
 from bot import ModerationBot
 
 
-class TemperatureConverter():
+class TemperatureConverter:
     def __init__(self, client_instance: ModerationBot) -> None:
         self.client = client_instance
         self.storage = client_instance.storage
 
-
-
-
-    def  c_to_f(self, c):
+    def c_to_f(self, c):
         return (c * 1.8) + 32
 
     def f_to_c(self, f):
         return (f - 32) / 1.8
 
-
-
-
     async def on_message(self, message: discord.Message):
         # allowed_channel = 1541891962955894835 #senshabot fork test 2
-
-        #if message.channel.id != allowed_channel:
+        # if message.channel.id != allowed_channel:
         #    return
 
         # matches various ways to type temperature (21C, 21 C, 21°C. 21 ° C. -3.5C) and comma versions
         TEMP_REGEX = re.compile(
-            r'(?P<value>-?\d+(?:[.,]\d+)?)\s*(?:°\s*)?(?P<unit>[cCfF])\b'
+            r"(?P<value>-?\d+(?:[.,]\d+)?)\s*(?:°\s*)?(?P<unit>[cCfF])\b"
         )
 
         # check if message contains a temperature.
@@ -40,7 +32,7 @@ class TemperatureConverter():
         matches = TEMP_REGEX.findall(message.content)
 
         starting = "-# beep boop! I detected a temperature:"
-        closing= "-# For now I can only convert Celsius <-> Fahrenheit! Feel free to send a ModMail if you want me to learn more!"
+        closing = "-# For now I can only convert Celsius <-> Fahrenheit! Feel free to send a ModMail if you want me to learn more!"
 
         if len(matches) >= 1:
             # collect all and only send one message cause delay
@@ -63,7 +55,9 @@ class TemperatureConverter():
                 messages.append(msg)
 
             await message.channel.send(
-                f"{starting}\n" + "\n".join(messages) + f"\n{closing}")
+                f"{starting}\n" + "\n".join(messages) + f"\n{closing}"
+            )
+
 
 # Collects a list of classes in the file
 classes = inspect.getmembers(
