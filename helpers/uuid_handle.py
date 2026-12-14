@@ -4,15 +4,8 @@ from enum import Enum
 
 from helpers.slurs import slurs
 
-HANDLE_LENGTH = 36
+GEN_LENGTH = 36
 HANDLE_CHARS = [
-    "a",
-    "b",
-    "c",
-    "d",
-    "e",
-    "f",
-    "g",
     "0",
     "1",
     "2",
@@ -23,8 +16,17 @@ HANDLE_CHARS = [
     "7",
     "8",
     "9",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
 ]
 
+# the game internally does not accept uuids with 'g' in them
+UUID_CHARS = HANDLE_CHARS[: len(HANDLE_CHARS) - 1]
 DASH_POS = [
     8,
     13,
@@ -48,7 +50,7 @@ class handle_utils:
     def get(self) -> str:
         self.handle = "h"
 
-        for _ in range(HANDLE_LENGTH):
+        for _ in range(GEN_LENGTH):
             c = secrets.randbelow(len(HANDLE_CHARS))
             self.handle += HANDLE_CHARS[c]
 
@@ -67,12 +69,12 @@ class uuid_utils:
 
     def get(self) -> str:
         self.uuid = ""
-        for _ in range(HANDLE_LENGTH):
+        for _ in range(GEN_LENGTH):
             if len(self.uuid) in DASH_POS:
                 self.uuid += "-"
             else:
-                c = secrets.randbelow(len(HANDLE_CHARS))
-                self.uuid += HANDLE_CHARS[c]
+                c = secrets.randbelow(len(UUID_CHARS))
+                self.uuid += UUID_CHARS[c]
 
         while slurs().check(self.uuid):
             self.uuid = self.get()
