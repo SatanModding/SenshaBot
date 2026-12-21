@@ -1,0 +1,557 @@
+{
+  "guilds": {
+    "1192168800473321624": {
+      "banned_users": {},
+      "log_channel_id": 1512461265531048128,
+      "mod_roles": [],
+      "muted_role_id": 1512461257846952157,
+      "muted_users": {},
+      "responses": {
+        "entries": {},
+        "next_response_id": 1,
+        "settings": {
+          "channel_blacklist": [],
+          "channel_whitelist": [],
+          "cooldown_seconds": 300,
+          "exempt_role_ids": [],
+          "ignore_mods": true
+        }
+      },
+      "warned_users": {}
+    },
+    "1211056047784198186": {
+      "banned_users": {
+        "1271137582150844489": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "Accrued three warnings"
+        },
+        "1308391812494397473": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "Accrued three warnings"
+        },
+        "1342839605103300742": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "Accrued three warnings"
+        },
+        "1483767639913533622": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "Accrued three warnings"
+        },
+        "1506004438924394657": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "Accrued three warnings"
+        },
+        "1515793032077639803": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "Accrued three warnings"
+        },
+        "1543928790139281520": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "Accrued three warnings"
+        },
+        "1566873112673259721": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "Accrued three warnings"
+        },
+        "318686893816676352": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "Accrued three warnings"
+        },
+        "566858058983145512": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "Accrued three warnings"
+        },
+        "578736236873646101": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "Accrued three warnings"
+        },
+        "971482336954822758": {
+          "duration": "perma",
+          "normal_duration": "perma",
+          "reason": "this isn't an airport you don't need to announce your departure"
+        }
+      },
+      "log_channel_id": 1534263790978334761,
+      "mod_roles": [1211115320526503976],
+      "muted_role_id": 1551982759033962526,
+      "muted_users": {},
+      "responses": {
+        "entries": {
+          "1": {
+            "channel_blacklist": [],
+            "channel_whitelist": [],
+            "cooldown_seconds": 0,
+            "created_by": "_skiz__",
+            "enabled": true,
+            "exempt_role_ids": [],
+            "id": 1,
+            "ignore_mods": false,
+            "match_type": "emoji",
+            "name": "NeverPissAlone",
+            "priority": 100,
+            "response_text": "<a:pissi:1510381701941956618>",
+            "response_type": "send_message",
+            "triggers": [
+              "<a:pissi:1515779986697752727>",
+              "<a:pissi:1510381701941956618>",
+              "<a:pissi:1510381803863674910>",
+              "<a:pisser:1510380465343828068>",
+              "<a:pisser:1136716396013818009>"
+            ]
+          },
+          "10": {
+            "channel_blacklist": null,
+            "channel_whitelist": null,
+            "cooldown_seconds": null,
+            "created_by": "_skiz__",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 10,
+            "ignore_mods": false,
+            "match_type": "emoji",
+            "name": "EmojiTest",
+            "priority": 100,
+            "response_text": "<a:happynathyjump:1429183428355559475>",
+            "response_type": "send_message",
+            "triggers": ["<a:happynathyjump:1429183428355559475>"]
+          },
+          "11": {
+            "channel_blacklist": null,
+            "channel_whitelist": null,
+            "cooldown_seconds": null,
+            "created_by": "_skiz__",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 11,
+            "ignore_mods": false,
+            "match_type": "emoji",
+            "name": "PeepoPitchfork",
+            "priority": 100,
+            "response_text": "<a:pepepitchfork:1246476346885144696>",
+            "response_type": "send_message",
+            "triggers": ["<a:pepepitchfork:1246476346885144696>"]
+          },
+          "12": {
+            "channel_blacklist": null,
+            "channel_whitelist": null,
+            "cooldown_seconds": 60,
+            "created_by": "_skiz__",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 12,
+            "ignore_mods": false,
+            "match_type": "regex",
+            "name": "SenshaBot",
+            "priority": 100,
+            "response_text": "<:ApuLookUp:1296147624151220254>",
+            "response_type": "send_message",
+            "triggers": ["(?i)\\bsensha(?:[\\s_-]*)bot\\b"]
+          },
+          "13": {
+            "channel_blacklist": null,
+            "channel_whitelist": null,
+            "cooldown_seconds": null,
+            "created_by": "_skiz__",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 13,
+            "ignore_mods": false,
+            "match_type": "phrase",
+            "name": "Kilometer Morales",
+            "priority": 100,
+            "response_text": "Did you mean, Kilometer Morales?",
+            "response_type": "send_message",
+            "triggers": ["Miles Morales"]
+          },
+          "15": {
+            "channel_blacklist": null,
+            "channel_whitelist": null,
+            "cooldown_seconds": null,
+            "created_by": "majestic_piss_lord",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 15,
+            "ignore_mods": false,
+            "match_type": "word",
+            "name": "modmail help",
+            "priority": 100,
+            "response_text": "When using <@&1211417429314379909> you use the prefix \"?\".\nWhen using <@&1367355737931644950> you use the prefix \"=\".\nReply: ?areply or ?reply / =reply.\nClosing: ?aclose closingmessage or ?close closingmessage / =close closingmessage.",
+            "response_type": "send_message",
+            "triggers": ["modmail help"]
+          },
+          "16": {
+            "channel_blacklist": null,
+            "channel_whitelist": [1211667428875046983],
+            "cooldown_seconds": null,
+            "created_by": "majestic_piss_lord",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 16,
+            "ignore_mods": false,
+            "match_type": "word",
+            "name": "assets",
+            "priority": 100,
+            "response_text": "https://discord.com/channels/1211056047784198186/1211667428875046983/1264210074356682762",
+            "response_type": "send_message",
+            "triggers": ["cmty cat"]
+          },
+          "17": {
+            "channel_blacklist": null,
+            "channel_whitelist": [1211667428875046983],
+            "cooldown_seconds": null,
+            "created_by": "majestic_piss_lord",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 17,
+            "ignore_mods": false,
+            "match_type": "word",
+            "name": "assets",
+            "priority": 100,
+            "response_text": "https://discord.com/channels/1211056047784198186/1211667428875046983/1264210074356682762",
+            "response_type": "send_message",
+            "triggers": ["cmty cat"]
+          },
+          "2": {
+            "channel_blacklist": null,
+            "channel_whitelist": null,
+            "cooldown_seconds": null,
+            "created_by": "_skiz__",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 2,
+            "ignore_mods": false,
+            "match_type": "word",
+            "name": "Test",
+            "priority": 100,
+            "response_text": "bar",
+            "response_type": "send_message",
+            "triggers": ["foo"]
+          },
+          "3": {
+            "channel_blacklist": [],
+            "channel_whitelist": [],
+            "cooldown_seconds": null,
+            "created_by": "_skiz__",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 3,
+            "ignore_mods": false,
+            "match_type": "word",
+            "name": "Ari is here",
+            "priority": 100,
+            "response_text": "<a:ariwalking2u:1414298502678188122>",
+            "response_type": "send_message",
+            "triggers": ["Ari"]
+          },
+          "4": {
+            "channel_blacklist": null,
+            "channel_whitelist": null,
+            "cooldown_seconds": null,
+            "created_by": "_skiz__",
+            "enabled": true,
+            "exempt_role_ids": [1211857010899943497],
+            "id": 4,
+            "ignore_mods": null,
+            "match_type": "word",
+            "name": "Anti-Commission Scam",
+            "priority": 100,
+            "response_text": "# Regarding commissions:\n\nPlease be aware that scammers look for people asking for commissions.\n- To commission someone, have a look at <#1363587763001098382> \n- This link will also have more information on red flags to look out for\n- If anyone in this server DMs you for a commission please report them\n\n-# I am a bot. This is an automated response.\n-# If you have any questions please ask a <@&1211115320526503976> or <#1282313947810107403>",
+            "response_type": "send_message",
+            "triggers": [
+              "commission",
+              "comision",
+              "commision",
+              "comission",
+              "comm",
+              "comms"
+            ]
+          },
+          "5": {
+            "channel_blacklist": null,
+            "channel_whitelist": null,
+            "cooldown_seconds": null,
+            "created_by": "_skiz__",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 5,
+            "ignore_mods": false,
+            "match_type": "emoji",
+            "name": "Glerm",
+            "priority": 100,
+            "response_text": "<:Glerm:1509888027000836166>",
+            "response_type": "send_message",
+            "triggers": ["<:Glerm:1509888027000836166>"]
+          },
+          "6": {
+            "channel_blacklist": [],
+            "channel_whitelist": [],
+            "cooldown_seconds": null,
+            "created_by": "majestic_piss_lord",
+            "enabled": true,
+            "exempt_role_ids": [],
+            "id": 6,
+            "ignore_mods": false,
+            "match_type": "phrase",
+            "name": "haj",
+            "priority": 100,
+            "response_text": "<:haj_flag_pride_trans:1313516807411339406>",
+            "response_type": "send_message",
+            "triggers": ["Trans rights"]
+          },
+          "7": {
+            "channel_blacklist": null,
+            "channel_whitelist": null,
+            "cooldown_seconds": null,
+            "created_by": "majestic_piss_lord",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 7,
+            "ignore_mods": false,
+            "match_type": "phrase",
+            "name": "mr. beast",
+            "priority": 100,
+            "response_text": "https://tenor.com/view/mrbeast-ytpmv-rap-battle-squid-game-squid-game-vs-mrbeast-gif-25491394",
+            "response_type": "send_message",
+            "triggers": ["mr. beast", "mr beast", "mrbeast"]
+          },
+          "8": {
+            "channel_blacklist": null,
+            "channel_whitelist": null,
+            "cooldown_seconds": null,
+            "created_by": "_skiz__",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 8,
+            "ignore_mods": false,
+            "match_type": "phrase",
+            "name": "Skill Issue",
+            "priority": 90,
+            "response_text": "https://tenor.com/view/frankly-thats-a-skill-issue-hazzikostas-ion-ion-hazzikostas-skill-issue-gif-21595688",
+            "response_type": "send_message",
+            "triggers": ["skill issue"]
+          },
+          "9": {
+            "channel_blacklist": null,
+            "channel_whitelist": null,
+            "cooldown_seconds": null,
+            "created_by": "_skiz__",
+            "enabled": true,
+            "exempt_role_ids": null,
+            "id": 9,
+            "ignore_mods": false,
+            "match_type": "word",
+            "name": "Poop",
+            "priority": 100,
+            "response_text": "doopy",
+            "response_type": "send_message",
+            "triggers": ["poopy"]
+          }
+        },
+        "next_response_id": 18,
+        "settings": {
+          "channel_blacklist": [],
+          "channel_whitelist": [],
+          "cooldown_seconds": 300,
+          "exempt_role_ids": [],
+          "ignore_mods": true
+        }
+      },
+      "starboarded_messages": {
+        "1437560420310450186": true,
+        "1460693639230656759": true,
+        "1541143768143626400": true,
+        "1541735286189457408": true,
+        "1543381591487938620": true,
+        "1544362154101178469": true,
+        "1546184881573470268": true,
+        "1551269081808769126": true,
+        "1574092698380668928": true,
+        "1579976508058116280": true,
+        "1582236968559976611": true
+      },
+      "warned_users": {
+        "1267447452437315625": {
+          "active_weight": [0, 0],
+          "clearer": ["majestic_piss_lord", "majestic_piss_lord"],
+          "duration": [2592000, 2592000],
+          "executor": ["khbsd", "majestic_piss_lord"],
+          "normal_duration": [-1, -1],
+          "reason": ["test", "boop"],
+          "timestamp": [1787676243.5830326, 1787683313.8452306],
+          "weight": [3, 3]
+        },
+        "1271137582150844489": {
+          "active_weight": [3],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["jerinski"],
+          "normal_duration": [-1],
+          "reason": ["solicitation"],
+          "timestamp": [1796676572.8176517],
+          "weight": [3]
+        },
+        "1308391812494397473": {
+          "active_weight": [0],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["missren"],
+          "normal_duration": [-1],
+          "reason": ["Unsolicited DMs"],
+          "timestamp": [1787983683.380178],
+          "weight": [3]
+        },
+        "1342839605103300742": {
+          "active_weight": [3],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["c_hampagne"],
+          "normal_duration": [-1],
+          "reason": ["cold dming users"],
+          "timestamp": [1788865568.259845],
+          "weight": [3]
+        },
+        "1483767639913533622": {
+          "active_weight": [3],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["missren"],
+          "normal_duration": [-1],
+          "reason": ["cold DMs/solicitation"],
+          "timestamp": [1793918801.524404],
+          "weight": [3]
+        },
+        "1495524960733499584": {
+          "active_weight": [0],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["khbsd"],
+          "normal_duration": [-1],
+          "reason": ["testing"],
+          "timestamp": [1787676797.8529198],
+          "weight": [3]
+        },
+        "1506004438924394657": {
+          "active_weight": [3],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["jerinski"],
+          "normal_duration": [-1],
+          "reason": ["scam account"],
+          "timestamp": [1789384999.949776],
+          "weight": [3]
+        },
+        "1515793032077639803": {
+          "active_weight": [0],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["missren"],
+          "normal_duration": [-1],
+          "reason": ["Spam"],
+          "timestamp": [1788133212.202332],
+          "weight": [3]
+        },
+        "1543928790139281520": {
+          "active_weight": [3],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["jerinski"],
+          "normal_duration": [-1],
+          "reason": ["comms scammer"],
+          "timestamp": [1793906825.0672748],
+          "weight": [3]
+        },
+        "1566873112673259721": {
+          "active_weight": [3],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["missren"],
+          "normal_duration": [-1],
+          "reason": ["solicitation"],
+          "timestamp": [1795634285.5901644],
+          "weight": [3]
+        },
+        "318686893816676352": {
+          "active_weight": [3],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["jerinski"],
+          "normal_duration": [-1],
+          "reason": ["."],
+          "timestamp": [1796676438.4672167],
+          "weight": [3]
+        },
+        "495316563885555713": {
+          "active_weight": [0],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["missren"],
+          "normal_duration": [-1],
+          "reason": ["Unsolicited DMs"],
+          "timestamp": [1786992064.2743342],
+          "weight": [3]
+        },
+        "533812808043724800": {
+          "active_weight": [0],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["missren"],
+          "normal_duration": [-1],
+          "reason": ["spam"],
+          "timestamp": [1787086421.808919],
+          "weight": [3]
+        },
+        "566858058983145512": {
+          "active_weight": [3],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["jerinski"],
+          "normal_duration": [-1],
+          "reason": ["solicitation"],
+          "timestamp": [1796994275.1831207],
+          "weight": [3]
+        },
+        "578736236873646101": {
+          "active_weight": [3],
+          "clearer": [""],
+          "duration": [2592000],
+          "executor": ["c_hampagne"],
+          "normal_duration": [-1],
+          "reason": ["breaking rules on soliciting comms"],
+          "timestamp": [1796747595.4508615],
+          "weight": [3]
+        }
+      }
+    },
+    "1514159212886757526": {
+      "banned_users": {},
+      "log_channel_id": 1548997873671209022,
+      "mod_roles": [],
+      "muted_role_id": 1548997866838556743,
+      "muted_users": {},
+      "responses": {
+        "entries": {},
+        "next_response_id": 1,
+        "settings": {
+          "channel_blacklist": [],
+          "channel_whitelist": [],
+          "cooldown_seconds": 300,
+          "exempt_role_ids": [],
+          "ignore_mods": true
+        }
+      },
+      "starboarded_messages": {},
+      "warned_users": {}
+    }
+  }
+}
